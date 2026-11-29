@@ -1,0 +1,744 @@
+[
+ {
+  "path": "/",
+  "slug": "",
+  "title": "Ginecologista e Obstetra em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Ginecologista e obstetra em Goiânia com foco em atendimento particular. Pré-natal, rotina ginecológica, exames e cuidado individualizado.\">\n<meta property=\"og:title\" content=\"Ginecologista e Obstetra em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Ginecologista e obstetra em Goiânia com foco em atendimento particular. Pré-natal, rotina ginecológica, exames e cuidado individualizado.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista e Obstetra em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Ginecologista e obstetra em Goiânia com foco em atendimento particular. Pré-natal, rotina ginecológica, exames e cuidado individualizado.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/\" />\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"Physician\",\"name\":\"Dr. Jony Rodrigues Barbosa\",\"description\":\"M\\u00e9dico ginecologista e obstetra em Goi\\u00e2nia\",\"url\":\"https:\\/\\/drjonybarbosa.com.br\\/\",\"image\":\"https:\\/\\/drjonybarbosa.com.br\\/wp-content\\/themes\\/dr-jony\\/assets\\/images\\/figma-home\\/about-doctor-desk.png\",\"telephone\":\"+55 62 9950-4788\",\"email\":\"contato@drjonybarbosa.com.br\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Rua 3A, Policl\\u00ednica S\\u00e3o Luiz, 211 - Goi\\u00e2nia, GO\",\"addressLocality\":\"Goi\\u00e2nia\",\"addressRegion\":\"GO\",\"addressCountry\":\"BR\"},\"medicalSpecialty\":[\"Gynecology\",\"Obstetrics\"]}</script>",
+  "bodyClass": "home wp-singular page-template page-template-front-page page-template-front-page-php page page-id-49 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/calculadoras/",
+  "slug": "calculadoras",
+  "title": "Calculadoras Gestacionais e Ginecológicas | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Calculadoras de data provável do parto, cronograma pré-natal, período fértil, ganho de peso, pré-eclâmpsia e contrações.\">\n<meta property=\"og:title\" content=\"Calculadoras Gestacionais e Ginecológicas | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Calculadoras de data provável do parto, cronograma pré-natal, período fértil, ganho de peso, pré-eclâmpsia e contrações.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/calculadoras\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Calculadoras Gestacionais e Ginecológicas | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Calculadoras de data provável do parto, cronograma pré-natal, período fértil, ganho de peso, pré-eclâmpsia e contrações.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calculadoras obst\\u00e9tricas e ginecol\\u00f3gicas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/calculadoras/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-calculator-family page-template-page-calculator-family-php page page-id-9 page-parent wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/calculators.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js",
+   "/wp-content/themes/dr-jony/assets/js/calculators.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/calculadoras/calculadora-cronograma-pre-natal/",
+  "slug": "calculadoras/calculadora-cronograma-pre-natal",
+  "title": "Calculadora de Cronograma Pré-natal",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Gere marcos aproximados do acompanhamento pré-natal.\">\n<meta property=\"og:title\" content=\"Calculadora de Cronograma Pré-natal\">\n<meta property=\"og:description\" content=\"Gere marcos aproximados do acompanhamento pré-natal.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/calculadoras/calculadora-cronograma-pre-natal\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Calculadora de Cronograma Pré-natal\">\n<meta name=\"twitter:description\" content=\"Gere marcos aproximados do acompanhamento pré-natal.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calculadoras obst\\u00e9tricas e ginecol\\u00f3gicas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Calculadora de Cronograma Pr\\u00e9-natal\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\\/calculadora-cronograma-pre-natal\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/calculadoras/calculadora-cronograma-pre-natal/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-calculator-family page-template-page-calculator-family-php page page-id-38 page-child parent-pageid-9 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/calculators.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js",
+   "/wp-content/themes/dr-jony/assets/js/calculators.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/calculadoras/calculadora-cronometro-contracoes/",
+  "slug": "calculadoras/calculadora-cronometro-contracoes",
+  "title": "Cronômetro de Contrações",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Cronometre contrações e intervalos de forma simples.\">\n<meta property=\"og:title\" content=\"Cronômetro de Contrações\">\n<meta property=\"og:description\" content=\"Cronometre contrações e intervalos de forma simples.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/calculadoras/calculadora-cronometro-contracoes\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Cronômetro de Contrações\">\n<meta name=\"twitter:description\" content=\"Cronometre contrações e intervalos de forma simples.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calculadoras obst\\u00e9tricas e ginecol\\u00f3gicas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Cron\\u00f4metro de Contra\\u00e7\\u00f5es\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\\/calculadora-cronometro-contracoes\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/calculadoras/calculadora-cronometro-contracoes/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-calculator-family page-template-page-calculator-family-php page page-id-42 page-child parent-pageid-9 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/calculators.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js",
+   "/wp-content/themes/dr-jony/assets/js/calculators.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/calculadoras/calculadora-data-provavel-parto/",
+  "slug": "calculadoras/calculadora-data-provavel-parto",
+  "title": "Calculadora de Data Provável do Parto",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Estime a data provável do parto pela data da última menstruação.\">\n<meta property=\"og:title\" content=\"Calculadora de Data Provável do Parto\">\n<meta property=\"og:description\" content=\"Estime a data provável do parto pela data da última menstruação.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/calculadoras/calculadora-data-provavel-parto\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Calculadora de Data Provável do Parto\">\n<meta name=\"twitter:description\" content=\"Estime a data provável do parto pela data da última menstruação.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calculadoras obst\\u00e9tricas e ginecol\\u00f3gicas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Calculadora de Data Prov\\u00e1vel do Parto\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\\/calculadora-data-provavel-parto\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/calculadoras/calculadora-data-provavel-parto/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-calculator-family page-template-page-calculator-family-php page page-id-37 page-child parent-pageid-9 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/calculators.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js",
+   "/wp-content/themes/dr-jony/assets/js/calculators.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/calculadoras/calculadora-ganho-peso-gestacional/",
+  "slug": "calculadoras/calculadora-ganho-peso-gestacional",
+  "title": "Calculadora de Ganho de Peso Gestacional",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Compare ganho de peso gestacional com faixas orientativas por IMC.\">\n<meta property=\"og:title\" content=\"Calculadora de Ganho de Peso Gestacional\">\n<meta property=\"og:description\" content=\"Compare ganho de peso gestacional com faixas orientativas por IMC.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/calculadoras/calculadora-ganho-peso-gestacional\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Calculadora de Ganho de Peso Gestacional\">\n<meta name=\"twitter:description\" content=\"Compare ganho de peso gestacional com faixas orientativas por IMC.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calculadoras obst\\u00e9tricas e ginecol\\u00f3gicas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Calculadora de Ganho de Peso Gestacional\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\\/calculadora-ganho-peso-gestacional\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/calculadoras/calculadora-ganho-peso-gestacional/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-calculator-family page-template-page-calculator-family-php page page-id-40 page-child parent-pageid-9 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/calculators.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js",
+   "/wp-content/themes/dr-jony/assets/js/calculators.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/calculadoras/calculadora-periodo-fertil-ovulacao/",
+  "slug": "calculadoras/calculadora-periodo-fertil-ovulacao",
+  "title": "Calculadora de Período Fértil e Ovulação",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Estime janela fértil e ovulação a partir do ciclo menstrual.\">\n<meta property=\"og:title\" content=\"Calculadora de Período Fértil e Ovulação\">\n<meta property=\"og:description\" content=\"Estime janela fértil e ovulação a partir do ciclo menstrual.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/calculadoras/calculadora-periodo-fertil-ovulacao\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Calculadora de Período Fértil e Ovulação\">\n<meta name=\"twitter:description\" content=\"Estime janela fértil e ovulação a partir do ciclo menstrual.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calculadoras obst\\u00e9tricas e ginecol\\u00f3gicas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Calculadora de Per\\u00edodo F\\u00e9rtil e Ovula\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\\/calculadora-periodo-fertil-ovulacao\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/calculadoras/calculadora-periodo-fertil-ovulacao/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-calculator-family page-template-page-calculator-family-php page page-id-39 page-child parent-pageid-9 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/calculators.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js",
+   "/wp-content/themes/dr-jony/assets/js/calculators.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/calculadoras/calculadora-risco-pre-eclampsia/",
+  "slug": "calculadoras/calculadora-risco-pre-eclampsia",
+  "title": "Calculadora de Risco para Pré-eclâmpsia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Triagem educativa de fatores de risco que devem ser discutidos em consulta.\">\n<meta property=\"og:title\" content=\"Calculadora de Risco para Pré-eclâmpsia\">\n<meta property=\"og:description\" content=\"Triagem educativa de fatores de risco que devem ser discutidos em consulta.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/calculadoras/calculadora-risco-pre-eclampsia\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Calculadora de Risco para Pré-eclâmpsia\">\n<meta name=\"twitter:description\" content=\"Triagem educativa de fatores de risco que devem ser discutidos em consulta.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Calculadoras obst\\u00e9tricas e ginecol\\u00f3gicas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Calculadora de Risco para Pr\\u00e9-ecl\\u00e2mpsia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/calculadoras\\/calculadora-risco-pre-eclampsia\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/calculadoras/calculadora-risco-pre-eclampsia/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-calculator-family page-template-page-calculator-family-php page page-id-41 page-child parent-pageid-9 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/calculators.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js",
+   "/wp-content/themes/dr-jony/assets/js/calculators.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/contato/",
+  "slug": "contato",
+  "title": "Contato | Dr. Jony Barbosa em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Agende consulta com Dr. Jony Barbosa em Goiânia. Atendimento particular em ginecologia, obstetrícia, pré-natal e exames.\">\n<meta property=\"og:title\" content=\"Contato | Dr. Jony Barbosa em Goiânia\">\n<meta property=\"og:description\" content=\"Agende consulta com Dr. Jony Barbosa em Goiânia. Atendimento particular em ginecologia, obstetrícia, pré-natal e exames.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/contato\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Contato | Dr. Jony Barbosa em Goiânia\">\n<meta name=\"twitter:description\" content=\"Agende consulta com Dr. Jony Barbosa em Goiânia. Atendimento particular em ginecologia, obstetrícia, pré-natal e exames.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contato\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/contato\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/contato/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-contato page-template-page-contato-php page page-id-5 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/core-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/especialidades/",
+  "slug": "especialidades",
+  "title": "Especialidades em Goiânia | Ginecologista e Obstetra Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Conheça as áreas de atendimento em ginecologia, obstetrícia, medicina fetal e ultrassonografia com Dr. Jony Barbosa em Goiânia.\">\n<meta property=\"og:title\" content=\"Especialidades em Goiânia | Ginecologista e Obstetra Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Conheça as áreas de atendimento em ginecologia, obstetrícia, medicina fetal e ultrassonografia com Dr. Jony Barbosa em Goiânia.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/especialidades\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Especialidades em Goiânia | Ginecologista e Obstetra Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Conheça as áreas de atendimento em ginecologia, obstetrícia, medicina fetal e ultrassonografia com Dr. Jony Barbosa em Goiânia.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologia, Obstetr\\u00edcia e Medicina Fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/especialidades/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-6 page-parent wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/especialidades/gestacao-alto-risco-goiania/",
+  "slug": "especialidades/gestacao-alto-risco-goiania",
+  "title": "Gestação de Alto Risco em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Pré-natal de alto risco em Goiânia com acompanhamento próximo, exames específicos e atendimento particular com Dr. Jony Barbosa.\">\n<meta property=\"og:title\" content=\"Gestação de Alto Risco em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Pré-natal de alto risco em Goiânia com acompanhamento próximo, exames específicos e atendimento particular com Dr. Jony Barbosa.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/especialidades/gestacao-alto-risco-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Gestação de Alto Risco em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Pré-natal de alto risco em Goiânia com acompanhamento próximo, exames específicos e atendimento particular com Dr. Jony Barbosa.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologia, Obstetr\\u00edcia e Medicina Fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Gesta\\u00e7\\u00e3o de Alto Risco\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\\/gestacao-alto-risco-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/especialidades/gestacao-alto-risco-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-11 page-child parent-pageid-6 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/especialidades/ginecologia-goiania/",
+  "slug": "especialidades/ginecologia-goiania",
+  "title": "Ginecologista em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Consulta com ginecologista em Goiânia para rotina, prevenção, sintomas ginecológicos e acompanhamento individualizado com Dr. Jony Barbosa.\">\n<meta property=\"og:title\" content=\"Ginecologista em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Consulta com ginecologista em Goiânia para rotina, prevenção, sintomas ginecológicos e acompanhamento individualizado com Dr. Jony Barbosa.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/especialidades/ginecologia-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Consulta com ginecologista em Goiânia para rotina, prevenção, sintomas ginecológicos e acompanhamento individualizado com Dr. Jony Barbosa.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologia, Obstetr\\u00edcia e Medicina Fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ginecologia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\\/ginecologia-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/especialidades/ginecologia-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-12 page-child parent-pageid-6 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/especialidades/medicina-fetal-goiania/",
+  "slug": "especialidades/medicina-fetal-goiania",
+  "title": "Medicina Fetal em Goiânia | Dr. Jony Barbosa - Diagnóstico Fetal",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Atendimento em medicina fetal em Goiânia com ultrassom morfológico, ecocardiografia fetal e diagnóstico pré-natal com Dr. Jony Barbosa.\">\n<meta property=\"og:title\" content=\"Medicina Fetal em Goiânia | Dr. Jony Barbosa - Diagnóstico Fetal\">\n<meta property=\"og:description\" content=\"Atendimento em medicina fetal em Goiânia com ultrassom morfológico, ecocardiografia fetal e diagnóstico pré-natal com Dr. Jony Barbosa.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/especialidades/medicina-fetal-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Medicina Fetal em Goiânia | Dr. Jony Barbosa - Diagnóstico Fetal\">\n<meta name=\"twitter:description\" content=\"Atendimento em medicina fetal em Goiânia com ultrassom morfológico, ecocardiografia fetal e diagnóstico pré-natal com Dr. Jony Barbosa.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologia, Obstetr\\u00edcia e Medicina Fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Medicina Fetal\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\\/medicina-fetal-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/especialidades/medicina-fetal-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-13 page-child parent-pageid-6 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/especialidades/obstetricia-goiania/",
+  "slug": "especialidades/obstetricia-goiania",
+  "title": "Obstetra em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Obstetra em Goiânia para pré-natal, parto e acompanhamento da gestação com atendimento particular e cuidado individualizado.\">\n<meta property=\"og:title\" content=\"Obstetra em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Obstetra em Goiânia para pré-natal, parto e acompanhamento da gestação com atendimento particular e cuidado individualizado.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/especialidades/obstetricia-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Obstetra em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Obstetra em Goiânia para pré-natal, parto e acompanhamento da gestação com atendimento particular e cuidado individualizado.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologia, Obstetr\\u00edcia e Medicina Fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Obstetr\\u00edcia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\\/obstetricia-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/especialidades/obstetricia-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-14 page-child parent-pageid-6 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/especialidades/ultrassonografia-goiania/",
+  "slug": "especialidades/ultrassonografia-goiania",
+  "title": "Ultrassonografia em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Ultrassonografia em Goiânia para exames ginecológicos, obstétricos e medicina fetal com avaliação cuidadosa e foco diagnóstico.\">\n<meta property=\"og:title\" content=\"Ultrassonografia em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Ultrassonografia em Goiânia para exames ginecológicos, obstétricos e medicina fetal com avaliação cuidadosa e foco diagnóstico.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/especialidades/ultrassonografia-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ultrassonografia em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Ultrassonografia em Goiânia para exames ginecológicos, obstétricos e medicina fetal com avaliação cuidadosa e foco diagnóstico.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologia, Obstetr\\u00edcia e Medicina Fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ultrassonografia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/especialidades\\/ultrassonografia-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/especialidades/ultrassonografia-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-15 page-child parent-pageid-6 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/",
+  "slug": "exames",
+  "title": "Exames em Goiânia | Ultrassonografia e Medicina Fetal com Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Confira os exames de ultrassonografia, medicina fetal e investigação ginecológica realizados por Dr. Jony Barbosa em Goiânia com foco diagnóstico.\">\n<meta property=\"og:title\" content=\"Exames em Goiânia | Ultrassonografia e Medicina Fetal com Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Confira os exames de ultrassonografia, medicina fetal e investigação ginecológica realizados por Dr. Jony Barbosa em Goiânia com foco diagnóstico.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Exames em Goiânia | Ultrassonografia e Medicina Fetal com Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Confira os exames de ultrassonografia, medicina fetal e investigação ginecológica realizados por Dr. Jony Barbosa em Goiânia com foco diagnóstico.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-7 page-parent wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/amniocentese-goiania/",
+  "slug": "exames/amniocentese-goiania",
+  "title": "Amniocentese em Goiânia | Dr. Jony Barbosa - Exame Pré-natal",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Amniocentese em Goiânia com Dr. Jony Barbosa. Diagnóstico genético fetal preciso e seguro. Agende seu exame: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Amniocentese em Goiânia | Dr. Jony Barbosa - Exame Pré-natal\">\n<meta property=\"og:description\" content=\"Amniocentese em Goiânia com Dr. Jony Barbosa. Diagnóstico genético fetal preciso e seguro. Agende seu exame: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/amniocentese-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Amniocentese em Goiânia | Dr. Jony Barbosa - Exame Pré-natal\">\n<meta name=\"twitter:description\" content=\"Amniocentese em Goiânia com Dr. Jony Barbosa. Diagnóstico genético fetal preciso e seguro. Agende seu exame: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Amniocentese\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/amniocentese-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/amniocentese-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-16 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/biopsia-vilo-corial-goiania/",
+  "slug": "exames/biopsia-vilo-corial-goiania",
+  "title": "Biópsia de Vilo Corial em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Biópsia de vilo corial em Goiânia para diagnóstico genético no 1º trimestre com Dr. Jony Barbosa.\">\n<meta property=\"og:title\" content=\"Biópsia de Vilo Corial em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Biópsia de vilo corial em Goiânia para diagnóstico genético no 1º trimestre com Dr. Jony Barbosa.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/biopsia-vilo-corial-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Biópsia de Vilo Corial em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Biópsia de vilo corial em Goiânia para diagnóstico genético no 1º trimestre com Dr. Jony Barbosa.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Bi\\u00f3psia de Vilo Corial\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/biopsia-vilo-corial-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/biopsia-vilo-corial-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-17 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/cariotipo-goiania/",
+  "slug": "exames/cariotipo-goiania",
+  "title": "Exame de Cariótipo em Goiânia | Dr. Jony Barbosa - Genética",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Cariótipo fetal e investigação de abortos em Goiânia. Análise cromossômica completa com Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Exame de Cariótipo em Goiânia | Dr. Jony Barbosa - Genética\">\n<meta property=\"og:description\" content=\"Cariótipo fetal e investigação de abortos em Goiânia. Análise cromossômica completa com Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/cariotipo-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Exame de Cariótipo em Goiânia | Dr. Jony Barbosa - Genética\">\n<meta name=\"twitter:description\" content=\"Cariótipo fetal e investigação de abortos em Goiânia. Análise cromossômica completa com Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Cari\\u00f3tipo\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/cariotipo-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/cariotipo-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-18 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/cordocentese-goiania/",
+  "slug": "exames/cordocentese-goiania",
+  "title": "Cordocentese em Goiânia | Dr. Jony Barbosa - Medicina Fetal",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Cordocentese (punção de cordão) em Goiânia para diagnóstico fetal avançado. Dr. Jony Barbosa, especialista. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Cordocentese em Goiânia | Dr. Jony Barbosa - Medicina Fetal\">\n<meta property=\"og:description\" content=\"Cordocentese (punção de cordão) em Goiânia para diagnóstico fetal avançado. Dr. Jony Barbosa, especialista. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/cordocentese-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Cordocentese em Goiânia | Dr. Jony Barbosa - Medicina Fetal\">\n<meta name=\"twitter:description\" content=\"Cordocentese (punção de cordão) em Goiânia para diagnóstico fetal avançado. Dr. Jony Barbosa, especialista. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Cordocentese\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/cordocentese-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/cordocentese-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-19 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/fish-goiania/",
+  "slug": "exames/fish-goiania",
+  "title": "Exame FISH em Goiânia | Dr. Jony Barbosa - Genética Rápida",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"FISH em Goiânia. Resultado em 48h para cromossomos 13, 18, 21, X e Y. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Exame FISH em Goiânia | Dr. Jony Barbosa - Genética Rápida\">\n<meta property=\"og:description\" content=\"FISH em Goiânia. Resultado em 48h para cromossomos 13, 18, 21, X e Y. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/fish-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Exame FISH em Goiânia | Dr. Jony Barbosa - Genética Rápida\">\n<meta name=\"twitter:description\" content=\"FISH em Goiânia. Resultado em 48h para cromossomos 13, 18, 21, X e Y. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Exame FISH\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/fish-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/fish-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-20 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/monitoracao-ovulacao-goiania/",
+  "slug": "exames/monitoracao-ovulacao-goiania",
+  "title": "Monitoração de Ovulação em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Ultrassom seriado para monitorar ovulação em Goiânia. Aumente suas chances de gravidez com Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Monitoração de Ovulação em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Ultrassom seriado para monitorar ovulação em Goiânia. Aumente suas chances de gravidez com Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/monitoracao-ovulacao-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Monitoração de Ovulação em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Ultrassom seriado para monitorar ovulação em Goiânia. Aumente suas chances de gravidez com Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Monitora\\u00e7\\u00e3o de Ovula\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/monitoracao-ovulacao-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/monitoracao-ovulacao-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-21 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/nipt-goiania/",
+  "slug": "exames/nipt-goiania",
+  "title": "NIPT em Goiânia | Dr. Jony Barbosa - Teste Pré-natal Não Invasivo",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"NIPT em Goiânia. Triagem de síndrome de Down sem procedimento invasivo. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"NIPT em Goiânia | Dr. Jony Barbosa - Teste Pré-natal Não Invasivo\">\n<meta property=\"og:description\" content=\"NIPT em Goiânia. Triagem de síndrome de Down sem procedimento invasivo. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/nipt-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"NIPT em Goiânia | Dr. Jony Barbosa - Teste Pré-natal Não Invasivo\">\n<meta name=\"twitter:description\" content=\"NIPT em Goiânia. Triagem de síndrome de Down sem procedimento invasivo. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"NIPT - Teste Pr\\u00e9-natal N\\u00e3o Invasivo\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/nipt-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/nipt-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-22 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/snip-array-goiania/",
+  "slug": "exames/snip-array-goiania",
+  "title": "SNIP Array em Goiânia | Dr. Jony Barbosa - Genética Avançada",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"SNIP Array (CGH Array) em Goiânia. Detecta alterações cromossômicas submicroscópicas. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"SNIP Array em Goiânia | Dr. Jony Barbosa - Genética Avançada\">\n<meta property=\"og:description\" content=\"SNIP Array (CGH Array) em Goiânia. Detecta alterações cromossômicas submicroscópicas. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/snip-array-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"SNIP Array em Goiânia | Dr. Jony Barbosa - Genética Avançada\">\n<meta name=\"twitter:description\" content=\"SNIP Array (CGH Array) em Goiânia. Detecta alterações cromossômicas submicroscópicas. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"SNIP Array\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/snip-array-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/snip-array-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-23 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/ultrassom-mamas-goiania/",
+  "slug": "exames/ultrassom-mamas-goiania",
+  "title": "Ultrassom de Mamas em Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Ultrassom de mamas em Goiânia para rastreamento e investigação de nódulos. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Ultrassom de Mamas em Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Ultrassom de mamas em Goiânia para rastreamento e investigação de nódulos. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/ultrassom-mamas-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ultrassom de Mamas em Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Ultrassom de mamas em Goiânia para rastreamento e investigação de nódulos. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ultrassom das Mamas\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/ultrassom-mamas-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/ultrassom-mamas-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-24 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/ultrassom-morfologico-primeiro-trimestre-goiania/",
+  "slug": "exames/ultrassom-morfologico-primeiro-trimestre-goiania",
+  "title": "Ultrassom Morfológico 1º Trimestre Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Morfológico de primeiro trimestre em Goiânia. Translucência nucal e rastreamento de malformações precoces. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Ultrassom Morfológico 1º Trimestre Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Morfológico de primeiro trimestre em Goiânia. Translucência nucal e rastreamento de malformações precoces. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/ultrassom-morfologico-primeiro-trimestre-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ultrassom Morfológico 1º Trimestre Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Morfológico de primeiro trimestre em Goiânia. Translucência nucal e rastreamento de malformações precoces. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ultrassom Morfol\\u00f3gico de Primeiro Trimestre\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/ultrassom-morfologico-primeiro-trimestre-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/ultrassom-morfologico-primeiro-trimestre-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-25 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/ultrassom-morfologico-segundo-trimestre-goiania/",
+  "slug": "exames/ultrassom-morfologico-segundo-trimestre-goiania",
+  "title": "Ultrassom Morfológico 2º Trimestre Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Morfológico de segundo trimestre em Goiânia com avaliação anatômica completa do bebê por Dr. Jony Barbosa.\">\n<meta property=\"og:title\" content=\"Ultrassom Morfológico 2º Trimestre Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Morfológico de segundo trimestre em Goiânia com avaliação anatômica completa do bebê por Dr. Jony Barbosa.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/ultrassom-morfologico-segundo-trimestre-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ultrassom Morfológico 2º Trimestre Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Morfológico de segundo trimestre em Goiânia com avaliação anatômica completa do bebê por Dr. Jony Barbosa.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ultrassom Morfol\\u00f3gico de Segundo Trimestre\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/ultrassom-morfologico-segundo-trimestre-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/ultrassom-morfologico-segundo-trimestre-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-26 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/ultrassom-morfologico-terceiro-trimestre-goiania/",
+  "slug": "exames/ultrassom-morfologico-terceiro-trimestre-goiania",
+  "title": "Ultrassom Morfológico 3º Trimestre Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Morfológico de terceiro trimestre em Goiânia. Avaliação de crescimento e vitalidade fetal. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Ultrassom Morfológico 3º Trimestre Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Morfológico de terceiro trimestre em Goiânia. Avaliação de crescimento e vitalidade fetal. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/ultrassom-morfologico-terceiro-trimestre-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ultrassom Morfológico 3º Trimestre Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Morfológico de terceiro trimestre em Goiânia. Avaliação de crescimento e vitalidade fetal. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ultrassom Morfol\\u00f3gico de Terceiro Trimestre\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/ultrassom-morfologico-terceiro-trimestre-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/ultrassom-morfologico-terceiro-trimestre-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-27 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/ultrassom-obstetrico-doppler-goiania/",
+  "slug": "exames/ultrassom-obstetrico-doppler-goiania",
+  "title": "Ultrassom Doppler Obstétrico Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Doppler obstétrico em Goiânia. Avaliação de fluxo sanguíneo fetal e placentário. Dr. Jony Barbosa especialista. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Ultrassom Doppler Obstétrico Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Doppler obstétrico em Goiânia. Avaliação de fluxo sanguíneo fetal e placentário. Dr. Jony Barbosa especialista. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/ultrassom-obstetrico-doppler-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ultrassom Doppler Obstétrico Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Doppler obstétrico em Goiânia. Avaliação de fluxo sanguíneo fetal e placentário. Dr. Jony Barbosa especialista. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ultrassom Obst\\u00e9trico com Doppler\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/ultrassom-obstetrico-doppler-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/ultrassom-obstetrico-doppler-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-28 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/exames/ultrassom-obstetrico-transvaginal-goiania/",
+  "slug": "exames/ultrassom-obstetrico-transvaginal-goiania",
+  "title": "Ultrassom Transvaginal Obstétrico Goiânia | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Ultrassom transvaginal obstétrico em Goiânia. Avaliação de colo uterino e gestação inicial. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:title\" content=\"Ultrassom Transvaginal Obstétrico Goiânia | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Ultrassom transvaginal obstétrico em Goiânia. Avaliação de colo uterino e gestação inicial. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/exames/ultrassom-obstetrico-transvaginal-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ultrassom Transvaginal Obstétrico Goiânia | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Ultrassom transvaginal obstétrico em Goiânia. Avaliação de colo uterino e gestação inicial. Dr. Jony Barbosa. Agende: (62) 9950-4788\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Exames de ultrassonografia e medicina fetal em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ultrassom Obst\\u00e9trico Transvaginal\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/exames\\/ultrassom-obstetrico-transvaginal-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/exames/ultrassom-obstetrico-transvaginal-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-medical page-template-page-medical-php page page-id-29 page-child parent-pageid-7 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/medical-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/localizacao/",
+  "slug": "localizacao",
+  "title": "Ginecologista em Goiânia por Localização | Dr. Jony Barbosa",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Páginas de localização para atendimento ginecológico e obstétrico em regiões estratégicas de Goiânia.\">\n<meta property=\"og:title\" content=\"Ginecologista em Goiânia por Localização | Dr. Jony Barbosa\">\n<meta property=\"og:description\" content=\"Páginas de localização para atendimento ginecológico e obstétrico em regiões estratégicas de Goiânia.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/localizacao\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista em Goiânia por Localização | Dr. Jony Barbosa\">\n<meta name=\"twitter:description\" content=\"Páginas de localização para atendimento ginecológico e obstétrico em regiões estratégicas de Goiânia.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologista e obstetra por localiza\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/localizacao/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-10 page-parent wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/localizacao/ginecologista-alphaville-flamboyant-goiania/",
+  "slug": "localizacao/ginecologista-alphaville-flamboyant-goiania",
+  "title": "Ginecologista no Alphaville Flamboyant em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Atendimento ginecológico e obstétrico para Alphaville Flamboyant.\">\n<meta property=\"og:title\" content=\"Ginecologista no Alphaville Flamboyant em Goiânia\">\n<meta property=\"og:description\" content=\"Atendimento ginecológico e obstétrico para Alphaville Flamboyant.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/localizacao/ginecologista-alphaville-flamboyant-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista no Alphaville Flamboyant em Goiânia\">\n<meta name=\"twitter:description\" content=\"Atendimento ginecológico e obstétrico para Alphaville Flamboyant.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologista e obstetra por localiza\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ginecologista no Alphaville Flamboyant em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\\/ginecologista-alphaville-flamboyant-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/localizacao/ginecologista-alphaville-flamboyant-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-45 page-child parent-pageid-10 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/localizacao/ginecologista-jardim-goias-goiania/",
+  "slug": "localizacao/ginecologista-jardim-goias-goiania",
+  "title": "Ginecologista no Jardim Goiás em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Atendimento particular para pacientes do Jardim Goiás.\">\n<meta property=\"og:title\" content=\"Ginecologista no Jardim Goiás em Goiânia\">\n<meta property=\"og:description\" content=\"Atendimento particular para pacientes do Jardim Goiás.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/localizacao/ginecologista-jardim-goias-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista no Jardim Goiás em Goiânia\">\n<meta name=\"twitter:description\" content=\"Atendimento particular para pacientes do Jardim Goiás.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologista e obstetra por localiza\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ginecologista no Jardim Goi\\u00e1s em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\\/ginecologista-jardim-goias-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/localizacao/ginecologista-jardim-goias-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-46 page-child parent-pageid-10 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/localizacao/ginecologista-setor-bueno-goiania/",
+  "slug": "localizacao/ginecologista-setor-bueno-goiania",
+  "title": "Ginecologista no Setor Bueno em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Atendimento ginecológico e obstétrico para pacientes do Setor Bueno.\">\n<meta property=\"og:title\" content=\"Ginecologista no Setor Bueno em Goiânia\">\n<meta property=\"og:description\" content=\"Atendimento ginecológico e obstétrico para pacientes do Setor Bueno.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-bueno-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista no Setor Bueno em Goiânia\">\n<meta name=\"twitter:description\" content=\"Atendimento ginecológico e obstétrico para pacientes do Setor Bueno.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologista e obstetra por localiza\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ginecologista no Setor Bueno em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\\/ginecologista-setor-bueno-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-bueno-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-43 page-child parent-pageid-10 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/localizacao/ginecologista-setor-marista-goiania/",
+  "slug": "localizacao/ginecologista-setor-marista-goiania",
+  "title": "Ginecologista no Setor Marista em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Atendimento particular para pacientes do Setor Marista e região.\">\n<meta property=\"og:title\" content=\"Ginecologista no Setor Marista em Goiânia\">\n<meta property=\"og:description\" content=\"Atendimento particular para pacientes do Setor Marista e região.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-marista-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista no Setor Marista em Goiânia\">\n<meta name=\"twitter:description\" content=\"Atendimento particular para pacientes do Setor Marista e região.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologista e obstetra por localiza\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ginecologista no Setor Marista em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\\/ginecologista-setor-marista-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-marista-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-44 page-child parent-pageid-10 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/localizacao/ginecologista-setor-oeste-goiania/",
+  "slug": "localizacao/ginecologista-setor-oeste-goiania",
+  "title": "Ginecologista no Setor Oeste em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Atendimento particular para pacientes do Setor Oeste.\">\n<meta property=\"og:title\" content=\"Ginecologista no Setor Oeste em Goiânia\">\n<meta property=\"og:description\" content=\"Atendimento particular para pacientes do Setor Oeste.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-oeste-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista no Setor Oeste em Goiânia\">\n<meta name=\"twitter:description\" content=\"Atendimento particular para pacientes do Setor Oeste.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologista e obstetra por localiza\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ginecologista no Setor Oeste em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\\/ginecologista-setor-oeste-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-oeste-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-48 page-child parent-pageid-10 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/localizacao/ginecologista-setor-sul-goiania/",
+  "slug": "localizacao/ginecologista-setor-sul-goiania",
+  "title": "Ginecologista no Setor Sul em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Atendimento ginecológico e obstétrico para pacientes do Setor Sul.\">\n<meta property=\"og:title\" content=\"Ginecologista no Setor Sul em Goiânia\">\n<meta property=\"og:description\" content=\"Atendimento ginecológico e obstétrico para pacientes do Setor Sul.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-sul-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Ginecologista no Setor Sul em Goiânia\">\n<meta name=\"twitter:description\" content=\"Atendimento ginecológico e obstétrico para pacientes do Setor Sul.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ginecologista e obstetra por localiza\\u00e7\\u00e3o\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ginecologista no Setor Sul em Goi\\u00e2nia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/localizacao\\/ginecologista-setor-sul-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/localizacao/ginecologista-setor-sul-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-47 page-child parent-pageid-10 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/",
+  "slug": "servicos",
+  "title": "Serviços e Procedimentos Ginecológicos em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Consultas, procedimentos ginecológicos e acompanhamento obstétrico com Dr. Jony Barbosa em Goiânia.\">\n<meta property=\"og:title\" content=\"Serviços e Procedimentos Ginecológicos em Goiânia\">\n<meta property=\"og:description\" content=\"Consultas, procedimentos ginecológicos e acompanhamento obstétrico com Dr. Jony Barbosa em Goiânia.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Serviços e Procedimentos Ginecológicos em Goiânia\">\n<meta name=\"twitter:description\" content=\"Consultas, procedimentos ginecológicos e acompanhamento obstétrico com Dr. Jony Barbosa em Goiânia.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-8 page-parent wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/avaliacao-fetal-goiania/",
+  "slug": "servicos/avaliacao-fetal-goiania",
+  "title": "Avaliação Fetal",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Avaliação do bem-estar fetal e orientação para acompanhamento obstétrico.\">\n<meta property=\"og:title\" content=\"Avaliação Fetal\">\n<meta property=\"og:description\" content=\"Avaliação do bem-estar fetal e orientação para acompanhamento obstétrico.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos/avaliacao-fetal-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Avaliação Fetal\">\n<meta name=\"twitter:description\" content=\"Avaliação do bem-estar fetal e orientação para acompanhamento obstétrico.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Avalia\\u00e7\\u00e3o Fetal\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\\/avaliacao-fetal-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/avaliacao-fetal-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-30 page-child parent-pageid-8 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/colposcopia-goiania/",
+  "slug": "servicos/colposcopia-goiania",
+  "title": "Colposcopia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Avaliação detalhada do colo do útero, vagina e vulva para investigação preventiva.\">\n<meta property=\"og:title\" content=\"Colposcopia\">\n<meta property=\"og:description\" content=\"Avaliação detalhada do colo do útero, vagina e vulva para investigação preventiva.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos/colposcopia-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Colposcopia\">\n<meta name=\"twitter:description\" content=\"Avaliação detalhada do colo do útero, vagina e vulva para investigação preventiva.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Colposcopia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\\/colposcopia-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/colposcopia-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-35 page-child parent-pageid-8 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/consulta-medica-goiania/",
+  "slug": "servicos/consulta-medica-goiania",
+  "title": "Consulta Médica",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Consulta ginecológica e obstétrica com escuta e acompanhamento individualizado.\">\n<meta property=\"og:title\" content=\"Consulta Médica\">\n<meta property=\"og:description\" content=\"Consulta ginecológica e obstétrica com escuta e acompanhamento individualizado.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos/consulta-medica-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Consulta Médica\">\n<meta name=\"twitter:description\" content=\"Consulta ginecológica e obstétrica com escuta e acompanhamento individualizado.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Consulta M\\u00e9dica\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\\/consulta-medica-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/consulta-medica-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-31 page-child parent-pageid-8 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/histerectomia-goiania/",
+  "slug": "servicos/histerectomia-goiania",
+  "title": "Histerectomia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Cirurgia de remoção do útero por via indicada conforme avaliação clínica.\">\n<meta property=\"og:title\" content=\"Histerectomia\">\n<meta property=\"og:description\" content=\"Cirurgia de remoção do útero por via indicada conforme avaliação clínica.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos/histerectomia-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Histerectomia\">\n<meta name=\"twitter:description\" content=\"Cirurgia de remoção do útero por via indicada conforme avaliação clínica.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Histerectomia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\\/histerectomia-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/histerectomia-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-32 page-child parent-pageid-8 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/insercao-diu-goiania/",
+  "slug": "servicos/insercao-diu-goiania",
+  "title": "Inserção de DIU",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Colocação de DIU hormonal ou de cobre com orientação individualizada.\">\n<meta property=\"og:title\" content=\"Inserção de DIU\">\n<meta property=\"og:description\" content=\"Colocação de DIU hormonal ou de cobre com orientação individualizada.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos/insercao-diu-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Inserção de DIU\">\n<meta name=\"twitter:description\" content=\"Colocação de DIU hormonal ou de cobre com orientação individualizada.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Inser\\u00e7\\u00e3o de DIU\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\\/insercao-diu-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/insercao-diu-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-34 page-child parent-pageid-8 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/laqueadura-tubaria-goiania/",
+  "slug": "servicos/laqueadura-tubaria-goiania",
+  "title": "Laqueadura Tubária",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Procedimento definitivo de contracepção feminina com planejamento e segurança.\">\n<meta property=\"og:title\" content=\"Laqueadura Tubária\">\n<meta property=\"og:description\" content=\"Procedimento definitivo de contracepção feminina com planejamento e segurança.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos/laqueadura-tubaria-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Laqueadura Tubária\">\n<meta name=\"twitter:description\" content=\"Procedimento definitivo de contracepção feminina com planejamento e segurança.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Laqueadura Tub\\u00e1ria\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\\/laqueadura-tubaria-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/laqueadura-tubaria-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-36 page-child parent-pageid-8 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/servicos/vasectomia-goiania/",
+  "slug": "servicos/vasectomia-goiania",
+  "title": "Vasectomia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Procedimento definitivo de contracepção masculina com recuperação rápida.\">\n<meta property=\"og:title\" content=\"Vasectomia\">\n<meta property=\"og:description\" content=\"Procedimento definitivo de contracepção masculina com recuperação rápida.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/servicos/vasectomia-goiania\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Vasectomia\">\n<meta name=\"twitter:description\" content=\"Procedimento definitivo de contracepção masculina com recuperação rápida.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Procedimentos ginecol\\u00f3gicos e atendimentos especializados\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Vasectomia\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/servicos\\/vasectomia-goiania\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/servicos/vasectomia-goiania/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-services-locations page-template-page-services-locations-php page page-id-33 page-child parent-pageid-8 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/services-locations.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ },
+ {
+  "path": "/sobre/",
+  "slug": "sobre",
+  "title": "Sobre Dr. Jony Barbosa | Ginecologista e Obstetra em Goiânia",
+  "head": "<meta name='robots' content='max-image-preview:large' />\n<meta name=\"description\" content=\"Conheça a trajetória, abordagem e atendimento do Dr. Jony Barbosa em ginecologia e obstetrícia em Goiânia.\">\n<meta property=\"og:title\" content=\"Sobre Dr. Jony Barbosa | Ginecologista e Obstetra em Goiânia\">\n<meta property=\"og:description\" content=\"Conheça a trajetória, abordagem e atendimento do Dr. Jony Barbosa em ginecologia e obstetrícia em Goiânia.\">\n<meta property=\"og:url\" content=\"https://drjonybarbosa.com.br/sobre\">\n<meta property=\"og:locale\" content=\"pt_BR\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"Sobre Dr. Jony Barbosa | Ginecologista e Obstetra em Goiânia\">\n<meta name=\"twitter:description\" content=\"Conheça a trajetória, abordagem e atendimento do Dr. Jony Barbosa em ginecologia e obstetrícia em Goiânia.\">\n<meta name=\"twitter:image\" content=\"https://drjonybarbosa.com.br/wp-content/themes/dr-jony/assets/images/figma-home/about-doctor-desk.png\">\n<script type=\"application/ld+json\">{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"In\\u00edcio\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Quem \\u00e9 o Dr. Jony?\",\"item\":\"https:\\/\\/drjonybarbosa.com.br\\/sobre\"}]}</script>\n<link rel=\"canonical\" href=\"https://drjonybarbosa.com.br/sobre/\" />",
+  "bodyClass": "wp-singular page-template page-template-page-sobre page-template-page-sobre-php page page-id-4 wp-embed-responsive wp-theme-dr-jony",
+  "css": [
+   "/wp-content/themes/dr-jony/assets/css/theme.css",
+   "/wp-content/themes/dr-jony/assets/css/home-global.css",
+   "/wp-content/themes/dr-jony/assets/css/core-pages.css"
+  ],
+  "js": [
+   "/wp-content/themes/dr-jony/assets/js/theme.js"
+  ],
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:wght@500;600&family=Inter:wght@400;700&family=Lato:wght@500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@500;700&family=Questrial&display=swap"
+ }
+]

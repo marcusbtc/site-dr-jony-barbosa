@@ -1,0 +1,492 @@
+:root {
+	--core-brand-700: #486284;
+	--core-brand-500: #8ca2c0;
+	--core-brand-300: #adbdd2;
+	--core-text-strong: #1f1f1f;
+	--core-text-body: #2f2f2f;
+	--core-text-muted: #4c5253;
+	--core-shadow-soft: 0 24px 60px rgba(72, 98, 132, 0.08);
+	--core-shadow-card: 0 12px 36px rgba(72, 98, 132, 0.08);
+}
+
+.core-page {
+	padding-top: 104px;
+}
+
+.core-container {
+	margin-inline: auto;
+	max-width: 1280px;
+	padding-inline: 24px;
+	width: 100%;
+}
+
+.core-container--narrow {
+	max-width: 1280px;
+}
+
+.core-breadcrumbs {
+	padding-block: 16px;
+}
+
+.core-breadcrumbs nav {
+	display: flex;
+	overflow-x: auto;
+	padding-block: 16px;
+	scrollbar-width: none;
+}
+
+.core-breadcrumbs nav::-webkit-scrollbar {
+	display: none;
+}
+
+.core-breadcrumbs ol {
+	align-items: center;
+	background: rgba(255, 255, 255, 0.7);
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 999px;
+	box-shadow: 0 8px 24px rgba(72, 98, 132, 0.05);
+	display: flex;
+	font-family: "Questrial", sans-serif;
+	font-size: 14px;
+	gap: 8px;
+	list-style: none;
+	margin: 0;
+	padding: 8px 16px;
+	white-space: nowrap;
+}
+
+.core-breadcrumbs li,
+.core-breadcrumbs__current {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+}
+
+.core-breadcrumbs a {
+	color: var(--core-text-muted);
+	text-decoration: none;
+}
+
+.core-breadcrumbs__current {
+	color: var(--core-brand-700);
+	font-weight: 500;
+}
+
+.core-breadcrumbs__current svg {
+	color: var(--core-brand-300);
+}
+
+.core-content {
+	padding-bottom: 80px;
+}
+
+.core-hero {
+	background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.75), transparent 30%), linear-gradient(135deg, rgba(255, 255, 255, 0.55), rgba(173, 189, 210, 0.18)), #ebedee;
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 24px;
+	box-shadow: var(--core-shadow-soft);
+	padding: 48px 24px;
+	text-align: center;
+}
+
+.core-eyebrow {
+	color: var(--core-brand-700);
+	font-family: "DM Sans", sans-serif;
+	font-size: 13px;
+	font-weight: 500;
+	letter-spacing: 0.14em;
+	margin: 0 0 16px;
+	text-transform: uppercase;
+}
+
+.core-hero h1 {
+	color: var(--core-text-strong);
+	font-family: "EB Garamond", Georgia, serif;
+	font-size: clamp(40px, 5vw, 64px);
+	font-weight: 500;
+	letter-spacing: 0.5px;
+	line-height: 1.12;
+	margin: 0;
+}
+
+.core-hero__intro {
+	color: var(--core-text-muted);
+	font-family: "Questrial", sans-serif;
+	font-size: 18px;
+	letter-spacing: 0.3px;
+	line-height: 32px;
+	margin: 16px auto 0;
+	max-width: 768px;
+}
+
+.core-panel {
+	background: rgba(255, 255, 255, 0.62);
+	border: 1px solid rgba(72, 98, 132, 0.07);
+	border-radius: 24px;
+	box-shadow: var(--core-shadow-soft);
+}
+
+.core-surface {
+	background: rgba(255, 255, 255, 0.82);
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 18px;
+	box-shadow: var(--core-shadow-card);
+}
+
+.core-about-intro {
+	align-items: center;
+	display: grid;
+	gap: 48px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	margin-top: 40px;
+	padding: 40px;
+}
+
+.core-profile-photo {
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 18px;
+	box-shadow: var(--core-shadow-card);
+	overflow: hidden;
+}
+
+.core-profile-photo img {
+	aspect-ratio: 4 / 5;
+	height: auto;
+	object-fit: cover;
+	width: 100%;
+}
+
+.core-about-copy {
+	color: var(--core-text-body);
+	font-family: "Questrial", sans-serif;
+	font-size: 18px;
+	line-height: 32px;
+}
+
+.core-about-copy > * + * {
+	margin-top: 24px;
+}
+
+.core-about-copy p {
+	margin-bottom: 0;
+}
+
+.core-credentials {
+	padding: 24px;
+}
+
+.core-credentials h3,
+.core-contact-method h3 {
+	color: var(--core-brand-700);
+	font-family: "Poppins", "DM Sans", sans-serif;
+	font-weight: 500;
+}
+
+.core-credentials h3 {
+	font-size: 18px;
+	line-height: 1.4;
+	margin: 0 0 8px;
+}
+
+.core-credentials ul {
+	color: var(--core-text-muted);
+	font-size: 14px;
+	line-height: 1.72;
+	list-style-position: inside;
+	margin: 0;
+	padding: 0;
+}
+
+.core-philosophy {
+	margin-top: 40px;
+	padding: 40px;
+}
+
+.core-philosophy > * + * {
+	margin-top: 32px;
+}
+
+.core-philosophy h2,
+.core-contact-card h2,
+.core-hours h2,
+.core-appointment h2 {
+	color: var(--core-text-strong);
+	font-family: "EB Garamond", Georgia, serif;
+	font-weight: 500;
+}
+
+.core-philosophy h2 {
+	font-size: 38px;
+	letter-spacing: 0.4px;
+	line-height: 1.1;
+	margin: 0;
+}
+
+.core-philosophy p {
+	color: var(--core-text-body);
+	font-family: "Questrial", sans-serif;
+	font-size: 18px;
+	line-height: 32px;
+	margin-bottom: 0;
+}
+
+.core-contact-grid {
+	display: grid;
+	gap: 40px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	margin-top: 40px;
+}
+
+.core-contact-grid__left {
+	display: grid;
+	gap: 40px;
+}
+
+.core-contact-card,
+.core-hours,
+.core-appointment {
+	padding: 32px;
+}
+
+.core-contact-card h2,
+.core-hours h2 {
+	font-size: 34px;
+	line-height: 1.1;
+	margin: 0 0 24px;
+}
+
+.core-contact-methods {
+	display: grid;
+	gap: 16px;
+}
+
+.core-contact-method {
+	align-items: flex-start;
+	display: flex;
+	gap: 16px;
+}
+
+.core-contact-icon {
+	align-items: center;
+	background: rgba(173, 189, 210, 0.22);
+	border-radius: 50%;
+	color: var(--core-brand-700);
+	display: flex;
+	flex: 0 0 48px;
+	height: 48px;
+	justify-content: center;
+	width: 48px;
+}
+
+.core-contact-method h3 {
+	font-size: 16px;
+	line-height: 1.5;
+	margin: 0;
+}
+
+.core-contact-method p {
+	color: var(--core-text-body);
+	font-size: 18px;
+	line-height: 1.55;
+	margin: 0;
+}
+
+.core-contact-method a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.core-hours .core-surface {
+	padding: 24px;
+}
+
+.core-hours ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.core-hours li {
+	align-items: center;
+	display: flex;
+	justify-content: space-between;
+	line-height: 1.5;
+	padding-bottom: 8px;
+}
+
+.core-hours li:first-child {
+	border-bottom: 1px solid rgba(72, 98, 132, 0.08);
+	margin-bottom: 12px;
+}
+
+.core-hours li:last-child {
+	padding-bottom: 0;
+}
+
+.core-hours strong {
+	color: var(--core-brand-700);
+	font-weight: 500;
+}
+
+.core-hours li:last-child strong {
+	color: var(--core-brand-500);
+	font-weight: 400;
+}
+
+.core-appointment h2 {
+	font-size: 38px;
+	line-height: 1.1;
+	margin: 0;
+}
+
+.core-appointment > p:not(.core-appointment__note) {
+	color: var(--core-text-muted);
+	line-height: 32px;
+	margin: 16px 0 32px;
+}
+
+.core-whatsapp-button {
+	align-items: center;
+	background: var(--core-brand-700);
+	border-radius: 26px;
+	box-shadow: 0 18px 34px rgba(72, 98, 132, 0.18);
+	color: #fff;
+	display: inline-flex;
+	font-family: "DM Sans", sans-serif;
+	font-size: 20px;
+	justify-content: center;
+	letter-spacing: 0.4px;
+	min-height: 64px;
+	padding: 20px;
+	text-align: center;
+	text-decoration: none;
+	transition: background-color 180ms ease, transform 180ms ease;
+	width: 100%;
+}
+
+.core-whatsapp-button:hover,
+.core-whatsapp-button:focus-visible {
+	background: #2f465d;
+	color: #fff;
+	transform: scale(1.02);
+}
+
+.core-appointment__note {
+	color: var(--core-brand-500);
+	font-size: 14px;
+	margin: 24px 0 0;
+	text-align: center;
+}
+
+@media (max-width: 767px) {
+	.core-page {
+		padding-top: 70px;
+	}
+
+	.core-container {
+		padding-inline: 24px;
+	}
+
+	.core-breadcrumbs {
+		padding-block: 8px;
+	}
+
+	.core-breadcrumbs nav {
+		padding-block: 16px;
+	}
+
+	.core-hero {
+		padding: 40px 24px;
+	}
+
+	.core-hero h1 {
+		font-size: 40px;
+	}
+
+	.core-hero__intro {
+		font-size: 17px;
+		line-height: 29px;
+	}
+
+	.core-about-intro,
+	.core-contact-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.core-about-intro {
+		gap: 32px;
+		padding: 32px;
+	}
+
+	.core-about-copy,
+	.core-philosophy p {
+		font-size: 17px;
+		line-height: 30px;
+	}
+
+	.core-philosophy,
+	.core-contact-card,
+	.core-hours,
+	.core-appointment {
+		padding: 32px;
+	}
+
+	.core-philosophy h2,
+	.core-appointment h2 {
+		font-size: 36px;
+	}
+
+	.core-contact-card h2,
+	.core-hours h2 {
+		font-size: 34px;
+	}
+
+	.core-contact-method p {
+		font-size: 16px;
+	}
+
+	.core-contact-grid__left,
+	.core-contact-grid {
+		gap: 40px;
+	}
+
+	.core-whatsapp-button {
+		font-size: 16px;
+		min-height: 52px;
+		padding: 14px 20px;
+	}
+}
+
+@media (max-width: 420px) {
+	.core-container {
+		padding-inline: 24px;
+	}
+
+	.core-hero,
+	.core-about-intro,
+	.core-philosophy,
+	.core-contact-card,
+	.core-hours,
+	.core-appointment {
+		border-radius: 24px;
+	}
+
+	.core-contact-card,
+	.core-hours,
+	.core-appointment {
+		padding: 32px;
+	}
+
+	.core-contact-method {
+		gap: 16px;
+	}
+
+	.core-contact-method p {
+		font-size: 15px;
+	}
+
+	.core-hours .core-surface {
+		font-size: 14px;
+		padding: 24px;
+	}
+}
