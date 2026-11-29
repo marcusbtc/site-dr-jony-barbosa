@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import pages from '../data/pages.json';
+import meta from '../data/404.json';
+import body from '../content/404.html?raw';
+---
+<Base title={meta.title} head='<meta name="robots" content="noindex">' bodyClass={meta.bodyClass} css={meta.css} js={pages[0].js.slice(0, 1)} fonts={pages[0].fonts}>
+	<Fragment set:html={body} />
+</Base>
