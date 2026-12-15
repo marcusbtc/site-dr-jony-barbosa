@@ -32,3 +32,7 @@ pnpm-debug.log*
 # database
 *.db
 payload.db
+
+# astro pilot
+.import-cache/
+tests/out/

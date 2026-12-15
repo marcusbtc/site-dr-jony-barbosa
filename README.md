@@ -1,185 +1,34 @@
-# Dr. Jony Barbosa - Ginecologista e Obstetra em Goiânia
+# drjonybarbosa.com.br
 
-## 🚀 Astro Website (Migrated from React)
+Static Astro build of drjonybarbosa.com.br, generated from the rendered WordPress site so the
+output matches it pixel for pixel.
 
-High-performance static website built with Astro and React Islands architecture.
-
-### ✨ Performance
-
-- **93% smaller JavaScript bundle** (150KB → 10KB)
-- **Instant first paint** (pre-rendered HTML)
-- **Perfect SEO** (server-rendered with metadata)
-- **Lighthouse Score**: 95-100 (expected)
-
-### 🛠 Tech Stack
-
-- **Astro 5** - Static site generator
-- **React 19** - Islands only (mobile menu + FAQ accordion)
-- **Tailwind CSS 4** - Utility-first styling
-- **TypeScript** - Type-safe code (strict mode)
-- **Lucide React** - Icons for interactive components
-
-### 📁 Project Structure
-
-```
-src/
-├── components/
-│   ├── ui/                  # Reusable components
-│   │   ├── Button.astro
-│   │   ├── Card.astro
-│   │   └── SectionTitle.astro
-│   ├── Accordion.tsx        # React island (FAQ)
-│   ├── MobileMenu.tsx       # React island (nav)
-│   ├── Header.astro
-│   ├── Footer.astro
-│   └── [12 section components]
-├── data/
-│   └── site-data.ts         # All content (services, FAQs, etc.)
-├── layouts/
-│   └── BaseLayout.astro     # HTML shell with SEO
-├── pages/
-│   └── index.astro          # Main page
-├── styles/
-│   └── global.css           # Tailwind + custom styles
-└── types/
-    └── index.ts             # TypeScript interfaces
-```
-
-### 🎨 Features
-
-- **Responsive Design** - Mobile-first approach
-- **Accessibility** - ARIA labels, semantic HTML
-- **SEO Optimized** - Meta tags, Open Graph, JSON-LD
-- **Fast Loading** - Minimal JavaScript, optimized images
-- **Type Safe** - No `any` types, full TypeScript
-- **Modern CSS** - Tailwind 4 with custom theme
-
-### 🚀 Quick Start
+## Commands
 
 ```bash
-# Install dependencies
-npm install
-
-# Start dev server
-npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
+pnpm install
+pnpm dev        # local dev server
+pnpm build      # static site in dist/
+pnpm check      # every page built, no broken internal references
+pnpm visual     # screenshot diff against the live site (needs: pnpm exec playwright install chromium)
 ```
 
-### 📝 Updating Content
+## How it is put together
 
-All content is centralized in `src/data/site-data.ts`:
+- `src/content/*.html` holds the inner HTML of `<main>` for each page; `src/data/pages.json` holds
+  the per-page title, head tags, body class and stylesheets.
+- `src/components/_header.html` and `_footer.html` are the shared chrome, identical on every page.
+- `public/wp-content/...` keeps the theme CSS, JS and images at their original URLs.
+- `scripts/import-from-wp.py` produced all of the above from the WordPress site. It is a one-time
+  importer: once WordPress is switched off, edit the files in `src/` directly.
 
-```typescript
-export const services: ServiceItem[] = [
-  {
-    title: "Pré-natal de Alto Risco",
-    slug: "pre-natal-alto-risco-goiania",
-    description: "Acompanhamento especializado..."
-  },
-  // ... more services
-];
-```
+## Things that will bite you
 
-Edit this file and rebuild to update:
-- Services
-- Exams
-- Procedures
-- FAQs
-- Contact information
-- Business hours
-- Blog posts
-
-### 🌐 Deployment
-
-See `DEPLOY.md` for detailed Hostinger deployment instructions.
-
-**Quick deploy:**
-1. `npm run build`
-2. Upload `dist/` contents to `public_html/` via FTP or File Manager
-3. Done!
-
-### 📊 Component Breakdown
-
-#### Static Components (0 KB JS)
-- Hero Section
-- Introduction
-- Services Grid
-- Prenatal Highlight
-- Exams Carousel
-- Doctor Bio
-- Procedures Grid
-- Why Choose
-- Video Section
-- CTA Section
-- Blog Teaser
-- Footer
-
-#### Interactive Components (2 KB JS)
-- **MobileMenu** - Hamburger navigation (1 KB)
-- **Accordion** - FAQ expand/collapse (1.1 KB)
-
-### 🎯 Key Benefits vs. React SPA
-
-| Feature | React SPA | Astro |
-|---------|-----------|-------|
-| Initial Load | ~150KB JS | ~10KB JS |
-| First Paint | After JS parse | Instant |
-| SEO | Client-rendered | Server-rendered |
-| Interactivity | Everything | Only what needs it |
-| Hosting | Needs SPA config | Static files |
-
-### 🔧 Configuration
-
-#### Tailwind Theme (`src/styles/global.css`)
-```css
-@theme {
-  --color-primary: #334e68;
-  --color-secondary: #627d98;
-  --color-accent: #2cb1bc;
-  --color-bgLight: #f0f4f8;
-  --font-serif: "Playfair Display", serif;
-  --font-sans: "Lato", sans-serif;
-}
-```
-
-#### Astro Config (`astro.config.mjs`)
-```javascript
-export default defineConfig({
-  site: 'https://drjonybarbosa.com.br',
-  output: 'static',
-  integrations: [react()],
-  vite: {
-    plugins: [tailwindcss()]
-  }
-});
-```
-
-### 📚 Documentation
-
-- **MIGRATION-SUMMARY.md** - Detailed migration report
-- **DEPLOY.md** - Deployment instructions
-- **This README** - Project overview
-
-### 🧑‍💻 Development
-
-The site uses Astro's islands architecture:
-- Most components are `.astro` files (static HTML, no JS)
-- Interactive components are `.tsx` files with `client:*` directives
-- Data is separated from presentation in `src/data/`
-- All types are defined in `src/types/` (no `any`)
-
-### 📞 Contact
-
-Dr. Jony Rodrigues Barbosa
-- **Phone**: +55 62 9950-4788
-- **Email**: contato@drjonybarbosa.com.br
-- **Address**: Rua 3A, Policlínica Sao Luiz, 211 - St. Aeroporto, Goiânia - GO
-
----
-
-**Built with ❤️ using Astro**
+- `compressHTML` is off on purpose. Whitespace between inline elements affects layout, and
+  minifying breaks the visual match.
+- `pnpm visual` compares against the live domain. After the domain points at this build it
+  compares the site with itself and proves nothing.
+- `<html lang="en-US">` is copied from the WordPress site. It should be `pt-BR`; changing it is a
+  separate, deliberate change.
+- Deploy is not wired up. `.github/workflows/deploy-openship.yml` is manual-only until the hosting
+  target is decided.

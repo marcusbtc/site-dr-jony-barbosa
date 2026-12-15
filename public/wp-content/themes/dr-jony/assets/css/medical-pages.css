@@ -1,0 +1,750 @@
+.medical-page {
+	--medical-brand: #486284;
+	--medical-brand-light: #8ca2c0;
+	--medical-page: #edf4f6;
+	--medical-surface: rgba(255, 255, 255, 0.82);
+	--medical-text: #1f1f1f;
+	--medical-body: #2f2f2f;
+	--medical-muted: #4c5253;
+	background: var(--medical-page);
+	color: var(--medical-body);
+	font-family: "Questrial", sans-serif;
+	min-height: 100vh;
+	padding: 120px 0 80px;
+}
+
+.medical-page *,
+.medical-page *::before,
+.medical-page *::after {
+	box-sizing: border-box;
+}
+
+.medical-container {
+	margin-inline: auto;
+	max-width: 1280px;
+	padding-inline: 24px;
+	width: 100%;
+}
+
+.medical-container--wide {
+	max-width: 1280px;
+}
+
+.medical-container--content {
+	max-width: 1280px;
+}
+
+.medical-breadcrumbs {
+	overflow-x: auto;
+	padding-block: 16px;
+	scrollbar-width: none;
+}
+
+.medical-breadcrumbs::-webkit-scrollbar {
+	display: none;
+}
+
+.medical-breadcrumbs ol {
+	align-items: center;
+	background: rgba(255, 255, 255, 0.7);
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 999px;
+	box-shadow: 0 8px 24px rgba(72, 98, 132, 0.05);
+	display: inline-flex;
+	font-size: 14px;
+	gap: 8px;
+	list-style: none;
+	margin: 0;
+	padding: 8px 16px;
+	white-space: nowrap;
+}
+
+.medical-breadcrumbs li {
+	align-items: center;
+	display: flex;
+}
+
+.medical-breadcrumbs a {
+	color: var(--medical-muted);
+	text-decoration: none;
+}
+
+.medical-breadcrumbs a[aria-current="page"] {
+	color: var(--medical-brand);
+	font-weight: 500;
+}
+
+.medical-breadcrumbs svg,
+.medical-text-link svg {
+	fill: none;
+	height: 14px;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 2;
+	width: 14px;
+}
+
+.medical-breadcrumbs li[aria-hidden="true"] {
+	color: #adbdd2;
+}
+
+.medical-archive__hero,
+.medical-detail__hero {
+	background: radial-gradient(circle at top left, rgba(255,255,255,.75), transparent 30%), linear-gradient(135deg, rgba(255,255,255,.55), rgba(173,189,210,.18)), #ebedee;
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 24px;
+	box-shadow: 0 18px 40px rgba(72, 98, 132, 0.08);
+}
+
+.medical-archive__hero {
+	margin: 16px 0 48px;
+	padding: 48px 24px;
+	text-align: center;
+}
+
+.medical-eyebrow {
+	color: var(--medical-brand);
+	font-family: "Poppins", "DM Sans", sans-serif;
+	font-size: 15px;
+	font-weight: 500;
+	letter-spacing: .06em;
+	margin: 0 0 16px;
+	text-transform: uppercase;
+}
+
+.medical-archive__hero h1,
+.medical-detail__hero h1 {
+	color: var(--medical-text);
+	font-family: "EB Garamond", serif;
+	font-size: clamp(42px, 5vw, 64px);
+	font-weight: 500;
+	letter-spacing: .5px;
+	line-height: 1.12;
+	margin: 0 0 24px;
+}
+
+.medical-archive__intro {
+	color: var(--medical-muted);
+	font-size: 18px;
+	letter-spacing: .3px;
+	line-height: 32px;
+	margin: 0 auto;
+	max-width: 768px;
+}
+
+.medical-archive__grid {
+	display: grid;
+	gap: 32px;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.medical-card,
+.medical-panel {
+	background: var(--medical-surface);
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	box-shadow: 0 14px 34px rgba(72, 98, 132, 0.07);
+}
+
+.medical-archive__card {
+	border-radius: 18px;
+	display: flex;
+	flex-direction: column;
+	min-height: 313px;
+	padding: 32px;
+	transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+
+.medical-archive__card:hover,
+.medical-linked-card:hover {
+	border-color: rgba(72, 98, 132, 0.18);
+	box-shadow: 0 18px 44px rgba(72, 98, 132, 0.1);
+	transform: translateY(-4px);
+}
+
+.medical-archive__icon {
+	align-items: center;
+	background: rgba(173, 189, 210, 0.18);
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 14px;
+	color: var(--medical-brand);
+	display: flex;
+	height: 56px;
+	justify-content: center;
+	margin-bottom: 24px;
+	width: 56px;
+}
+
+.medical-archive__icon svg {
+	fill: none;
+	height: 32px;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 2;
+	width: 32px;
+}
+
+.medical-archive__card h3,
+.medical-linked-card h3 {
+	color: var(--medical-text);
+	font-family: "EB Garamond", serif;
+	font-size: 28px;
+	font-weight: 500;
+	letter-spacing: .3px;
+	line-height: 1.15;
+	margin: 0 0 12px;
+}
+
+.medical-archive__card p,
+.medical-linked-card p {
+	color: var(--medical-muted);
+	font-size: 16px;
+	letter-spacing: .2px;
+	line-height: 28px;
+	margin: 0 0 24px;
+}
+
+.medical-text-link {
+	align-items: center;
+	color: var(--medical-brand-light);
+	display: inline-flex;
+	font-family: "DM Sans", sans-serif;
+	font-size: 14px;
+	gap: 4px;
+	letter-spacing: .08em;
+	margin-top: auto;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+.medical-text-link:hover {
+	color: var(--medical-brand);
+}
+
+.medical-breadcrumbs--detail {
+	padding-bottom: 16px;
+	padding-top: 2px;
+}
+
+.medical-detail__hero-wrap {
+	padding-bottom: 40px;
+}
+
+.medical-detail__hero {
+	margin: 0 auto;
+	max-width: 896px;
+	padding: 48px 24px;
+	text-align: center;
+}
+
+.medical-detail__hero--with-image {
+	align-items: center;
+	display: grid;
+	gap: 40px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	max-width: none;
+	text-align: left;
+}
+
+.medical-detail__hero h1 {
+	font-size: clamp(42px, 4.4vw, 56px);
+	line-height: 1.1;
+	margin-bottom: 0;
+}
+
+.medical-detail__intro {
+	color: var(--medical-muted);
+	font-size: clamp(18px, 1.7vw, 20px);
+	letter-spacing: .3px;
+	line-height: 32px;
+	margin: 24px 0 0;
+	max-width: 672px;
+}
+
+.medical-detail:not(.medical-detail--especialidades) .medical-detail__intro {
+	margin-inline: auto;
+}
+
+.medical-detail__notice {
+	color: var(--medical-brand-light);
+	font-family: "DM Sans", sans-serif;
+	font-size: 14px;
+	letter-spacing: .1em;
+	margin: 16px 0 0;
+	text-transform: uppercase;
+}
+
+.medical-detail__actions,
+.medical-closing__actions {
+	display: flex;
+	gap: 16px;
+	justify-content: center;
+	margin-top: 32px;
+}
+
+.medical-detail__hero--with-image .medical-detail__actions {
+	justify-content: flex-start;
+}
+
+.medical-button {
+	align-items: center;
+	background: var(--medical-brand);
+	border: 1px solid var(--medical-brand);
+	border-radius: 26px;
+	box-shadow: 0 14px 28px rgba(72, 98, 132, 0.16);
+	color: #fff;
+	display: inline-flex;
+	font-family: "DM Sans", sans-serif;
+	font-size: 16px;
+	justify-content: center;
+	letter-spacing: .5px;
+	min-height: 48px;
+	padding: 11px 32px;
+	text-decoration: none;
+	transition: background .2s, color .2s, transform .2s;
+}
+
+.medical-button:hover {
+	background: #3b526f;
+	color: #fff;
+	transform: translateY(-1px);
+}
+
+.medical-button--outline {
+	background: transparent;
+	box-shadow: none;
+	color: var(--medical-brand);
+}
+
+.medical-button--outline:hover {
+	background: var(--medical-brand);
+}
+
+.medical-detail__photo {
+	border-radius: 18px;
+	margin: 0;
+	overflow: hidden;
+}
+
+.medical-detail__photo img {
+	aspect-ratio: 16 / 10;
+	height: 100%;
+	object-fit: cover;
+	width: 100%;
+}
+
+.medical-content-section {
+	padding: 64px 0 96px;
+}
+
+.medical-panel {
+	border-radius: 24px;
+	margin-bottom: 40px;
+	padding: 40px;
+}
+
+.medical-panel:last-child {
+	margin-bottom: 0;
+}
+
+.medical-panel h2 {
+	color: var(--medical-text);
+	font-family: "EB Garamond", serif;
+	font-size: 34px;
+	font-weight: 500;
+	letter-spacing: .35px;
+	line-height: 1.12;
+	margin: 0 0 24px;
+}
+
+.medical-panel--intro h2 {
+	font-size: 40px;
+}
+
+.medical-panel__body {
+	font-size: 18px;
+	letter-spacing: .3px;
+	line-height: 32px;
+	margin: 0;
+}
+
+.medical-check-list,
+.medical-step-list {
+	display: grid;
+	gap: 16px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.medical-check-list li {
+	display: flex;
+	font-size: 18px;
+	gap: 12px;
+	line-height: 32px;
+}
+
+.medical-check-list li::before {
+	content: "✓";
+	color: var(--medical-brand-light);
+	font-family: "DM Sans", sans-serif;
+	font-size: 22px;
+}
+
+.medical-step-list {
+	gap: 24px;
+}
+
+.medical-step-list li {
+	align-items: flex-start;
+	display: flex;
+	gap: 16px;
+}
+
+.medical-step-list li > span {
+	align-items: center;
+	background: var(--medical-brand);
+	border-radius: 50%;
+	box-shadow: 0 10px 22px rgba(72, 98, 132, 0.18);
+	color: #fff;
+	display: flex;
+	flex: 0 0 40px;
+	font-family: "DM Sans", sans-serif;
+	font-size: 18px;
+	height: 40px;
+	justify-content: center;
+}
+
+.medical-step-list p {
+	font-size: 18px;
+	line-height: 32px;
+	margin: 4px 0 0;
+}
+
+.medical-benefit-grid {
+	display: grid;
+	gap: 24px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.medical-benefit-grid p {
+	align-items: flex-start;
+	border-radius: 18px;
+	display: flex;
+	gap: 16px;
+	line-height: 28px;
+	margin: 0;
+	padding: 24px;
+}
+
+.medical-benefit-grid p::before {
+	align-items: center;
+	background: rgba(72, 98, 132, 0.1);
+	border-radius: 50%;
+	color: var(--medical-brand);
+	display: flex;
+	flex: 0 0 32px;
+	height: 32px;
+	justify-content: center;
+	content: "✓";
+}
+
+.medical-linked-section {
+	padding-bottom: 96px;
+}
+
+.medical-linked-section--related {
+	padding-bottom: 112px;
+	padding-top: 80px;
+}
+
+.medical-section-heading {
+	margin: 0 auto 48px;
+	max-width: 720px;
+	text-align: center;
+}
+
+.medical-section-heading h2,
+.medical-closing h2 {
+	color: var(--medical-text);
+	font-family: "EB Garamond", serif;
+	font-size: clamp(38px, 4vw, 48px);
+	font-weight: 500;
+	line-height: 1.15;
+	margin: 0 0 16px;
+}
+
+.medical-section-heading p {
+	color: var(--medical-muted);
+	font-size: 18px;
+	line-height: 30px;
+	margin: 0;
+}
+
+.medical-linked-grid {
+	display: grid;
+	gap: 32px;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.medical-linked-card {
+	border-radius: 18px;
+	display: flex;
+	flex-direction: column;
+	min-height: 300px;
+	padding: 32px;
+	transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+
+.medical-linked-card__icon {
+	align-items: center;
+	background: rgba(173, 189, 210, 0.18);
+	border-radius: 14px;
+	color: var(--medical-brand);
+	display: flex;
+	height: 52px;
+	justify-content: center;
+	margin-bottom: 24px;
+	width: 52px;
+}
+
+.medical-linked-card__icon svg {
+	fill: none;
+	height: 26px;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-width: 2;
+	width: 26px;
+}
+
+.medical-faq-section {
+	padding: 112px 0;
+}
+
+.medical-faq-list {
+	display: grid;
+	gap: 16px;
+}
+
+.medical-faq-item {
+	border-radius: 18px;
+	margin: 0;
+	overflow: hidden;
+	padding: 0;
+}
+
+.medical-faq-item h3 {
+	margin: 0;
+}
+
+.medical-faq-item button {
+	align-items: center;
+	background: transparent;
+	border: 0;
+	color: var(--medical-brand);
+	cursor: pointer;
+	display: flex;
+	font-family: "Poppins", "DM Sans", sans-serif;
+	font-size: 18px;
+	font-weight: 500;
+	justify-content: space-between;
+	line-height: 28px;
+	list-style: none;
+	padding: 24px 32px;
+	text-align: left;
+	width: 100%;
+}
+
+.medical-faq-item button span {
+	align-items: center;
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 50%;
+	display: flex;
+	flex: 0 0 32px;
+	font-size: 22px;
+	height: 32px;
+	justify-content: center;
+	margin-left: 20px;
+	transition: transform .25s;
+}
+
+.medical-faq-item button svg {
+	fill: none;
+	height: 18px;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 1.8;
+	width: 18px;
+}
+
+.medical-faq-item button[aria-expanded="true"] span {
+	transform: rotate(180deg);
+}
+
+.medical-faq-answer {
+	border-top: 1px solid rgba(72, 98, 132, 0.06);
+	padding: 16px 32px 32px;
+}
+
+.medical-faq-answer p {
+	font-size: 17px;
+	line-height: 30px;
+	margin: 0;
+}
+
+.medical-closing {
+	padding: 112px 0 32px;
+}
+
+.medical-closing__inner {
+	background: linear-gradient(135deg, rgba(255,255,255,.5), rgba(173,189,210,.25)), #d3dde3;
+	border: 1px solid rgba(72, 98, 132, 0.08);
+	border-radius: 24px;
+	box-shadow: 0 18px 40px rgba(72, 98, 132, 0.08);
+	padding: 64px;
+	text-align: center;
+}
+
+.medical-closing__inner > p {
+	font-size: 18px;
+	line-height: 32px;
+	margin: 0 auto;
+	max-width: 760px;
+}
+
+.medical-phone {
+	align-items: center;
+	color: var(--medical-brand);
+	display: inline-flex;
+	font-family: "DM Sans", sans-serif;
+	font-size: 18px;
+	padding: 12px 16px;
+	text-decoration: none;
+}
+
+.medical-closing__facts {
+	border-top: 1px solid rgba(72, 98, 132, 0.12);
+	display: grid;
+	gap: 24px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	margin-top: 48px;
+	padding-top: 32px;
+}
+
+.medical-closing__label {
+	color: var(--medical-brand);
+	font-family: "DM Sans", sans-serif;
+	font-size: 13px;
+	letter-spacing: .1em;
+	text-transform: uppercase;
+}
+
+.medical-closing__facts p {
+	line-height: 26px;
+	margin: 8px 0 0;
+}
+
+@media (max-width: 1023px) {
+	.medical-archive__grid,
+	.medical-linked-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.medical-detail__hero--with-image {
+		grid-template-columns: 1fr;
+	}
+
+	.medical-detail__hero--with-image .medical-detail__photo {
+		grid-row: 1;
+	}
+}
+
+@media (max-width: 767px) {
+	.medical-page {
+		padding: 88px 0 48px;
+	}
+
+	.medical-container {
+		padding-inline: 20px;
+	}
+
+	.medical-breadcrumbs--detail ol {
+		max-width: none;
+	}
+
+	.medical-archive__hero,
+	.medical-detail__hero {
+		padding: 36px 20px;
+	}
+
+	.medical-archive__hero h1,
+	.medical-detail__hero h1 {
+		font-size: 42px;
+	}
+
+	.medical-archive__grid,
+	.medical-linked-grid,
+	.medical-benefit-grid,
+	.medical-closing__facts {
+		grid-template-columns: 1fr;
+	}
+
+	.medical-archive__card,
+	.medical-linked-card {
+		min-height: 0;
+		padding: 28px;
+	}
+
+	.medical-detail__hero--with-image {
+		gap: 32px;
+	}
+
+	.medical-detail__actions,
+	.medical-closing__actions {
+		align-items: stretch;
+		flex-direction: column;
+	}
+
+	.medical-detail__hero--with-image .medical-detail__actions {
+		justify-content: stretch;
+	}
+
+	.medical-content-section {
+		padding: 48px 0 72px;
+	}
+
+	.medical-panel {
+		padding: 28px 24px;
+	}
+
+	.medical-panel h2,
+	.medical-panel--intro h2 {
+		font-size: 32px;
+	}
+
+	.medical-linked-section,
+	.medical-linked-section--related,
+	.medical-faq-section {
+		padding-bottom: 72px;
+		padding-top: 0;
+	}
+
+	.medical-faq-list summary {
+		font-size: 16px;
+		padding: 20px;
+	}
+
+	.medical-faq-list details > div {
+		padding: 16px 20px 24px;
+	}
+
+	.medical-closing {
+		padding-top: 64px;
+	}
+
+	.medical-closing__inner {
+		padding: 40px 24px;
+	}
+}

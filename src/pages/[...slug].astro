@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import pages from '../data/pages.json';
+
+const bodies = import.meta.glob('../content/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+
+export function getStaticPaths() {
+  return pages.map((page) => ({ params: { slug: page.slug || undefined }, props: { page } }));
+}
+
+const { page } = Astro.props;
+const body = bodies[`../content/${page.slug.replaceAll('/', '__') || 'index'}.html`];
+if (body === undefined) throw new Error(`missing content for ${page.path}`);
+---
+<Base title={page.title} head={page.head} bodyClass={page.bodyClass} css={page.css} js={page.js} fonts={page.fonts}>
+	<Fragment set:html={body} />
+</Base>
